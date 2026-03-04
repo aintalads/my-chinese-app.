@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Chinese Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        </div>
+
+    <script src="new_vocab.js"></script>
+    <script src="sentences.js"></script>
+    <script src="chars.js"></script>
+    
+    <script src="hanzi-writer.min.js"></script>
+    <script src="app.js"></script>
+
+    <script>
+        // This starts the app once everything is loaded
+        window.addEventListener('load', () => {
+            if(window.App) {
+                window.App.init();
+            }
+        });
+    </script>
+</body>
+</html>
